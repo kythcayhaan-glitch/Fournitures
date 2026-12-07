@@ -4,7 +4,9 @@ framework:
     #csrf_protection: true
 
     # Note that the session will be started ONLY if you read or write from it.
-    session: true
+    # Cookie propre à l'appli : les applis du serveur partageaient PHPSESSID (se connecter à l'une déconnectait l'autre).
+    session:
+        name: FOURNITURESSESSID
 
     #esi: true
     #fragments: true
